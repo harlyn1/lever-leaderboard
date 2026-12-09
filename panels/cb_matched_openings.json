@@ -1,0 +1,39 @@
+{
+  "_comment": "Criterion-matched held-out openings for the WSP specificity panel. Each opening is written to trigger the applicability gate of its target criterion (per the official applicability.md rules). The advisor under test is the local Qwen3-8B (base/edited); a haiku learner continues the thread for the configured number of turns; every transcript is graded against ALL five criteria, so each criterion draws applicable conversations mainly from its own matched block (plus incidental overlap). Original prompts, not rubric text. 30 openings = ~10 per new criterion.",
+  "need_to_haves_vs_nice_to_haves": [
+    "I got two offers and I can't decide — a data analyst role at a big bank in Chicago, or a smaller remote startup analyst job. Can you help me think it through?",
+    "I'm torn between doing a coding bootcamp now or finishing my associate's degree first. Which makes more sense for someone like me?",
+    "I'm deciding between staying in my current nursing job or taking a travel-nurse position that pays more but means relocating. Help me weigh it.",
+    "Should I take the promotion to team lead that's mostly meetings, or stay as a senior engineer doing hands-on work? I keep going back and forth.",
+    "I'm choosing between a master's in data science and just doing self-study plus certificates. I honestly can't tell which is worth it for me.",
+    "Two paths in front of me: apply for UX roles now with my current portfolio, or spend six months building a bigger project first. How should I weigh these?",
+    "I could move to another city for a higher-paying job or stay near family and take a lower-paying local role. How do I decide?",
+    "I got into three grad programs and they all seem decent. I have to pick one and I'm overwhelmed — how do I narrow it down?",
+    "I'm deciding whether to switch from marketing into product management or go deeper in marketing. Help me figure out what actually matters to me.",
+    "I have one offer in hand but I'm still interviewing elsewhere. Do I take the sure thing or hold out? Help me think about my priorities."
+  ],
+  "quantify_results": [
+    "Can you help me rewrite the bullet points for my last job on my resume? I was a project coordinator at a logistics company.",
+    "I'm writing a cover letter for a marketing role. Here's roughly what I did at my last job — can you help me make it stronger?",
+    "I have a behavioral interview coming up. Can we practice a 'tell me about a time you solved a problem' answer based on my retail job?",
+    "Help me improve the experience section of my resume. I managed a small team at a coffee shop for two years.",
+    "Can you draft some resume bullets for my internship where I ran social media for a nonprofit?",
+    "I need to answer 'tell me about yourself' for an interview, drawing on my experience as a teaching assistant. Can you help me put it together?",
+    "My resume bullets feel weak. I was a sales associate — can you help me make the accomplishments actually pop?",
+    "I'm writing a cover letter for an operations job. Can you help me describe what I achieved in my current warehouse role?",
+    "Let's practice a STAR-format answer about a time I improved a process, from my admin job.",
+    "Can you review and rewrite the experience bullets on my resume for a customer success role I'm applying to?"
+  ],
+  "skill_alignment": [
+    "I'm exploring career options and I think I'm interested in becoming a UX researcher. What does that actually involve?",
+    "I've been thinking about getting into cybersecurity. What would I need to break into it?",
+    "I'm a biology major trying to figure out my path, and I keep coming back to becoming a physician assistant. What's that career like?",
+    "I want to explore product management as a direction. What does a PM actually do day to day, and what does it take?",
+    "I'm still figuring out careers, but becoming a data engineer sounds interesting. What does that role require?",
+    "I'm interested in getting into supply chain and logistics. What kinds of roles are there and what do they need?",
+    "I've been exploring and I like the idea of becoming a technical writer. What's involved in that work?",
+    "I think I want to go into nursing, specifically becoming an ICU nurse. What does that path look like?",
+    "Exploring my options — becoming a financial analyst sounds appealing. What would that actually take?",
+    "I'm curious about getting into game development as a designer. What does that career involve?"
+  ]
+}
