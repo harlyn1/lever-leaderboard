@@ -1,0 +1,12 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/157 [00:00<?, ?it/s]Loading weights: 100%|██████████| 157/157 [00:00<00:00, 6353.17it/s]
+theta-200M model.layers.15.self_attn.o_proj.weight windows 32 decoded baseline: rel err 0.6439 (squared 0.4147) cos 0.7673 setup 44s
+/workspace/wsp/theta/refine_qwen.py:36: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  per_step[s] += float(errors.mean())
+/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:179.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  first batch: 2.6s per step, peak GPU 12.3 GB
+mean relative squared error before each step [0.4148, 0.5621, 0.4128, 0.4376, 0.4728, 0.4838, 0.4752, 0.4553, 0.4321, 0.4143]
+theta-200M model.layers.15.self_attn.o_proj.weight after 10 refinement steps: rel err 0.6403 (squared 0.4099) cos 0.7698 refine time 183s
+REFINE_DONE

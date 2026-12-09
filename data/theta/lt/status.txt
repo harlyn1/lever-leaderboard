@@ -1,0 +1,20 @@
+### [01:09:13] start w4_lr1e-5
+### [01:11:00] end w4_lr1e-5 exit 0 LT_DONE best val 0.5853 at step 75 (start 1.0129)
+### [01:11:00] start w4_lr3e-5
+### [01:12:35] end w4_lr3e-5 exit 0 LT_DONE best val 0.5813 at step 35 (start 1.0129)
+### [01:12:35] start w4_lr1e-4
+### [01:14:09] end w4_lr1e-4 exit 0 LT_DONE best val 0.6050 at step 15 (start 1.0129)
+### [01:14:09] start z4_200M
+### [01:51:41] end z4_200M (queue restarted) LT_DONE best val 0.7414 at step 15 (start 1.0129)
+### [01:51:47] start w1_lr1e-5
+### [01:53:37] end w1_lr1e-5 exit 0 LT_DONE best val 0.6409 at step 150 (start 1.0129)
+### [02:10:39] start w1_lr3e-5
+### [02:12:25] end w1_lr3e-5 exit 0 LT_DONE best val 0.5915 at step 90 (start 1.0129)
+### [02:12:26] start w1_lr1e-4
+### [02:13:54] end w1_lr1e-4 exit 0 LT_DONE best val 0.5836 at step 40 (start 1.0129)
+### [06:10:12] start z1_200M
+### [06:28:40] end z1_200M exit 0 LT_DONE best val 0.6146 at step 15 (start 1.0129)
+### [06:30:40] start z1_3B
+### [07:15:32] end z1_3B exit 0 LT_DONE best val 0.6232 at step 10 (start 1.0129)
+### [07:15:32] LT_QUEUE_DONE
+### [08:00:01] ADAPTERS_DONE

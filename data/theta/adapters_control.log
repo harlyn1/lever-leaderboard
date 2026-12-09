@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights:  21%|██        | 52/253 [00:00<00:00, 476.72it/s]Loading weights:  40%|███▉      | 100/253 [00:00<00:00, 372.71it/s]Loading weights:  76%|███████▋  | 193/253 [00:00<00:00, 587.93it/s]Loading weights: 100%|██████████| 253/253 [00:00<00:00, 697.80it/s]
+pipeline weightspacelabs/theta-3B loaded in 28s params 3.27B
+model.layers.15.self_attn.o_proj.weight {"shift": {"sft": 1.003, "sdpo": 1.093, "rand1": 1.012, "rand2": 1.014, "rand_sdpo_size": 1.103}, "tok_cos": {"sft_sdpo": 0.353, "sft_rand1": 0.368, "sdpo_rand1": 0.354, "rand1_rand2": 0.367, "sdpo_randsdposize": 0.343}} 173s
+model.layers.22.self_attn.q_proj.weight {"shift": {"sft": 1.034, "sdpo": 1.173, "rand1": 1.033, "rand2": 1.035, "rand_sdpo_size": 1.179}, "tok_cos": {"sft_sdpo": 0.356, "sft_rand1": 0.378, "sdpo_rand1": 0.352, "rand1_rand2": 0.376, "sdpo_randsdposize": 0.349}} 184s
+model.layers.29.self_attn.o_proj.weight {"shift": {"sft": 0.956, "sdpo": 1.101, "rand1": 0.963, "rand2": 0.968, "rand_sdpo_size": 1.11}, "tok_cos": {"sft_sdpo": 0.348, "sft_rand1": 0.376, "sdpo_rand1": 0.352, "rand1_rand2": 0.375, "sdpo_randsdposize": 0.339}} 176s
+CONTROL_DONE

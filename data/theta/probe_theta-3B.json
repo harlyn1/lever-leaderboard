@@ -1,0 +1,24 @@
+{
+ "model.layers.15.self_attn.o_proj.weight": {
+  "tokens": [
+   65536,
+   128
+  ],
+  "rel_err": 0.39772236347198486,
+  "cos": 0.9206371903419495,
+  "shift_touched": 2.6415462493896484,
+  "shift_untouched": 0.6194019317626953,
+  "tok_norm": 11.18594741821289
+ },
+ "model.layers.22.mlp.down_proj.weight": {
+  "tokens": [
+   196608,
+   128
+  ],
+  "rel_err": 0.3978031575679779,
+  "cos": 0.9269068241119385,
+  "shift_touched": 2.6224863529205322,
+  "shift_untouched": 0.23243330419063568,
+  "tok_norm": 11.309837341308594
+ }
+}

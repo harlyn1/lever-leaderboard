@@ -1,0 +1,38 @@
+sft modules 252 r 16 alpha 32 targets ['v_proj', 'k_proj', 'down_proj', 'q_proj', 'o_proj', 'up_proj', 'gate_proj']
+sdpo modules 252 r 16 alpha 32 targets ['gate_proj', 'v_proj', 'down_proj', 'o_proj', 'q_proj', 'k_proj', 'up_proj']
+modules in all adapters 252
+  weight-space 60 / 252 11s
+  weight-space 120 / 252 22s
+  weight-space 180 / 252 32s
+  weight-space 240 / 252 43s
+sdpo mean relative update (x1000) by type {'down_proj': 5.13, 'gate_proj': 8.8, 'k_proj': 6.68, 'o_proj': 6.95, 'q_proj': 7.15, 'up_proj': 7.51, 'v_proj': 5.92}
+sdpo mean relative update (x1000) by layer [6.7, 8.0, 7.9, 7.4, 6.4, 6.6, 6.1, 6.1, 5.9, 5.6, 5.9, 6.0, 6.2, 6.2, 6.3, 6.2, 7.2, 7.4, 7.1, 7.6, 7.7, 7.2, 7.6, 7.4, 6.8, 7.0, 7.1, 7.1, 7.0, 7.4, 7.0, 7.0, 7.2, 8.0, 6.5, 6.7]
+sdpo top [('L19.mlp.gate_proj', 12.8), ('L1.mlp.up_proj', 12.1), ('L20.mlp.gate_proj', 12.0), ('L23.mlp.gate_proj', 11.6), ('L22.mlp.gate_proj', 11.4)]
+sft mean relative update (x1000) by type {'down_proj': 2.78, 'gate_proj': 6.21, 'k_proj': 3.83, 'o_proj': 4.21, 'q_proj': 3.88, 'up_proj': 5.19, 'v_proj': 3.73}
+sft mean relative update (x1000) by layer [3.5, 4.3, 4.2, 4.2, 4.0, 4.0, 3.8, 3.6, 3.6, 3.5, 4.0, 4.0, 4.0, 4.0, 4.0, 4.1, 4.2, 4.3, 4.4, 4.5, 4.5, 4.6, 4.6, 4.6, 4.5, 4.6, 4.5, 4.5, 4.6, 4.4, 4.7, 4.6, 4.5, 4.5, 4.8, 4.9]
+sft top [('L21.mlp.gate_proj', 8.7), ('L20.mlp.gate_proj', 8.3), ('L22.mlp.gate_proj', 8.1), ('L25.mlp.gate_proj', 7.6), ('L23.mlp.gate_proj', 7.6)]
+cosine between the two updates: mean 0.0035 by type {'down_proj': 0.0062, 'gate_proj': 0.004, 'k_proj': 0.0007, 'o_proj': 0.005, 'q_proj': 0.0005, 'up_proj': 0.0045, 'v_proj': 0.0035}
+cosine by layer [0.005, 0.009, 0.004, 0.004, 0.003, 0.004, 0.003, 0.002, 0.004, 0.003, 0.005, 0.007, 0.006, 0.006, 0.006, 0.004, 0.006, 0.005, 0.003, 0.004, 0.002, 0.003, 0.003, 0.003, 0.002, 0.001, 0.002, 0.001, 0.001, 0.003, 0.003, 0.002, 0.0, 0.002, 0.001, 0.0]
+correlation of per-module update size between adapters: 0.778
+PART1_DONE
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights:  28%|██▊       | 72/253 [00:00<00:00, 648.31it/s]Loading weights:  54%|█████▍    | 137/253 [00:00<00:00, 455.59it/s]Loading weights:  92%|█████████▏| 232/253 [00:00<00:00, 633.79it/s]Loading weights: 100%|██████████| 253/253 [00:00<00:00, 651.76it/s]
+pipeline weightspacelabs/theta-3B loaded in 29s params 3.27B
+L15.mlp.down_proj {'tok_norm': 11.2826, 'shift_sdpo': 1.0145, 'shift_sft': 0.903, 'tok_cos_ab': 0.3663, 'mean_cos_ab': 0.3929, 'rel_sdpo': 0.0054, 'rel_sft': 0.0026, 'cos_ab': 0.0094} 243s
+L15.self_attn.o_proj {'tok_norm': 11.1859, 'shift_sdpo': 1.0929, 'shift_sft': 1.003, 'tok_cos_ab': 0.3527, 'mean_cos_ab': 0.3203, 'rel_sdpo': 0.0068, 'rel_sft': 0.0045, 'cos_ab': 0.008} 91s
+L15.self_attn.q_proj {'tok_norm': 11.1671, 'shift_sdpo': 1.1017, 'shift_sft': 1.0026, 'tok_cos_ab': 0.3629, 'mean_cos_ab': 0.4578, 'rel_sdpo': 0.0062, 'rel_sft': 0.004, 'cos_ab': 0.0015} 91s
+L2.mlp.down_proj {'tok_norm': 11.0797, 'shift_sdpo': 1.3043, 'shift_sft': 1.2181, 'tok_cos_ab': 0.3799, 'mean_cos_ab': 0.5027, 'rel_sdpo': 0.0065, 'rel_sft': 0.004, 'cos_ab': 0.0025} 255s
+L2.self_attn.o_proj {'tok_norm': 11.2437, 'shift_sdpo': 1.1818, 'shift_sft': 0.9687, 'tok_cos_ab': 0.3341, 'mean_cos_ab': 0.4119, 'rel_sdpo': 0.0102, 'rel_sft': 0.0041, 'cos_ab': 0.0207} 90s
+L2.self_attn.q_proj {'tok_norm': 11.2621, 'shift_sdpo': 1.1252, 'shift_sft': 0.9898, 'tok_cos_ab': 0.3529, 'mean_cos_ab': 0.418, 'rel_sdpo': 0.0072, 'rel_sft': 0.0037, 'cos_ab': -0.0008} 88s
+L22.mlp.down_proj {'tok_norm': 11.3098, 'shift_sdpo': 1.0061, 'shift_sft': 0.8962, 'tok_cos_ab': 0.3663, 'mean_cos_ab': 0.4232, 'rel_sdpo': 0.0054, 'rel_sft': 0.0025, 'cos_ab': 0.0033} 253s
+L22.self_attn.o_proj {'tok_norm': 11.2076, 'shift_sdpo': 1.1077, 'shift_sft': 1.0041, 'tok_cos_ab': 0.3538, 'mean_cos_ab': 0.4571, 'rel_sdpo': 0.0069, 'rel_sft': 0.0043, 'cos_ab': 0.0027} 87s
+L22.self_attn.q_proj {'tok_norm': 11.1232, 'shift_sdpo': 1.1729, 'shift_sft': 1.0341, 'tok_cos_ab': 0.356, 'mean_cos_ab': 0.495, 'rel_sdpo': 0.0073, 'rel_sft': 0.0039, 'cos_ab': -0.0001} 90s
+L29.mlp.down_proj {'tok_norm': 11.2579, 'shift_sdpo': 0.9573, 'shift_sft': 0.8721, 'tok_cos_ab': 0.3674, 'mean_cos_ab': 0.4811, 'rel_sdpo': 0.0051, 'rel_sft': 0.0028, 'cos_ab': 0.0048} 258s
+L29.self_attn.o_proj {'tok_norm': 11.2578, 'shift_sdpo': 1.101, 'shift_sft': 0.9563, 'tok_cos_ab': 0.3481, 'mean_cos_ab': 0.4108, 'rel_sdpo': 0.0074, 'rel_sft': 0.0038, 'cos_ab': 0.0004} 93s
+L29.self_attn.q_proj {'tok_norm': 11.2428, 'shift_sdpo': 1.1517, 'shift_sft': 0.9873, 'tok_cos_ab': 0.3509, 'mean_cos_ab': 0.3551, 'rel_sdpo': 0.0074, 'rel_sft': 0.0034, 'cos_ab': 0.0009} 92s
+L35.mlp.down_proj {'tok_norm': 11.2877, 'shift_sdpo': 1.0069, 'shift_sft': 0.956, 'tok_cos_ab': 0.3774, 'mean_cos_ab': 0.5458, 'rel_sdpo': 0.0042, 'rel_sft': 0.003, 'cos_ab': 0.0006} 255s
+L35.self_attn.o_proj {'tok_norm': 11.234, 'shift_sdpo': 1.1061, 'shift_sft': 1.0587, 'tok_cos_ab': 0.3489, 'mean_cos_ab': 0.4492, 'rel_sdpo': 0.0065, 'rel_sft': 0.0057, 'cos_ab': 0.0028} 87s
+L35.self_attn.q_proj {'tok_norm': 11.2709, 'shift_sdpo': 1.2698, 'shift_sft': 1.0838, 'tok_cos_ab': 0.3376, 'mean_cos_ab': 0.3924, 'rel_sdpo': 0.0102, 'rel_sft': 0.0054, 'cos_ab': -0.0015} 83s
+L8.mlp.down_proj {'tok_norm': 11.2908, 'shift_sdpo': 0.9622, 'shift_sft': 0.8667, 'tok_cos_ab': 0.3719, 'mean_cos_ab': 0.3151, 'rel_sdpo': 0.0046, 'rel_sft': 0.0021, 'cos_ab': 0.0045} 252s
+L8.self_attn.o_proj {'tok_norm': 11.2715, 'shift_sdpo': 1.034, 'shift_sft': 0.9399, 'tok_cos_ab': 0.358, 'mean_cos_ab': 0.4787, 'rel_sdpo': 0.0062, 'rel_sft': 0.0037, 'cos_ab': 0.0072} 85s
+L8.self_attn.q_proj {'tok_norm': 11.2827, 'shift_sdpo': 1.0901, 'shift_sft': 0.9685, 'tok_cos_ab': 0.3554, 'mean_cos_ab': 0.5482, 'rel_sdpo': 0.0063, 'rel_sft': 0.0036, 'cos_ab': 0.001} 89s
+PART2_DONE

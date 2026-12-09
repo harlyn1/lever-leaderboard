@@ -1,0 +1,37 @@
+examples 27 train 21 val 6 distinct openings 17
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<02:49,  2.34it/s]Loading weights:   4%|▍         | 17/399 [00:00<00:09, 40.28it/s]Loading weights:  10%|▉         | 38/399 [00:00<00:04, 81.45it/s]Loading weights:  15%|█▍        | 59/399 [00:00<00:03, 111.39it/s]Loading weights:  19%|█▉        | 75/399 [00:00<00:02, 121.87it/s]Loading weights:  23%|██▎       | 92/399 [00:00<00:02, 130.34it/s]Loading weights:  27%|██▋       | 108/399 [00:01<00:02, 130.97it/s]Loading weights:  31%|███▏      | 125/399 [00:01<00:02, 136.41it/s]Loading weights:  35%|███▌      | 140/399 [00:01<00:01, 133.99it/s]Loading weights:  40%|███▉      | 158/399 [00:01<00:01, 142.40it/s]Loading weights:  43%|████▎     | 173/399 [00:01<00:01, 138.11it/s]Loading weights:  48%|████▊     | 191/399 [00:01<00:01, 144.24it/s]Loading weights:  52%|█████▏    | 206/399 [00:01<00:01, 138.54it/s]Loading weights:  56%|█████▌    | 224/399 [00:01<00:01, 144.31it/s]Loading weights:  60%|█████▉    | 239/399 [00:02<00:01, 138.00it/s]Loading weights:  64%|██████▍   | 255/399 [00:02<00:01, 143.77it/s]Loading weights:  68%|██████▊   | 270/399 [00:02<00:01, 128.89it/s]Loading weights:  73%|███████▎  | 290/399 [00:02<00:00, 141.97it/s]Loading weights:  76%|███████▋  | 305/399 [00:02<00:00, 134.51it/s]Loading weights:  81%|████████  | 323/399 [00:02<00:00, 140.33it/s]Loading weights:  85%|████████▍ | 338/399 [00:02<00:00, 134.01it/s]Loading weights:  88%|████████▊ | 352/399 [00:02<00:00, 135.53it/s]Loading weights:  92%|█████████▏| 368/399 [00:02<00:00, 136.19it/s]Loading weights:  96%|█████████▌| 384/399 [00:03<00:00, 140.09it/s]Loading weights: 100%|██████████| 399/399 [00:03<00:00, 125.70it/s]
+step 0 val 1.0129
+/workspace/wsp/theta/latent_train.py:109: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  curve.append((step, v, float(loss), rel)); print('step %d train %.4f val %.4f rel_change %.5f  %.1fs/step' % (step, float(loss), v, rel, (time.time() - t0) / step), flush=True)
+step 5 train 0.9089 val 0.9856 rel_change 0.00136  1.0s/step
+step 10 train 1.1064 val 0.9357 rel_change 0.00247  1.0s/step
+step 15 train 0.8958 val 0.8995 rel_change 0.00351  1.0s/step
+step 20 train 0.8952 val 0.8775 rel_change 0.00442  1.0s/step
+step 25 train 0.9465 val 0.8558 rel_change 0.00528  1.0s/step
+step 30 train 0.9012 val 0.8418 rel_change 0.00613  0.9s/step
+step 35 train 0.8659 val 0.8286 rel_change 0.00697  0.9s/step
+step 40 train 0.8680 val 0.8157 rel_change 0.00781  0.8s/step
+step 45 train 0.8739 val 0.8016 rel_change 0.00863  0.8s/step
+step 50 train 0.8062 val 0.7868 rel_change 0.00944  0.8s/step
+step 55 train 0.7943 val 0.7747 rel_change 0.01023  0.7s/step
+step 60 train 0.8561 val 0.7644 rel_change 0.01099  0.7s/step
+step 65 train 0.8174 val 0.7549 rel_change 0.01174  0.7s/step
+step 70 train 0.7065 val 0.7463 rel_change 0.01248  0.8s/step
+step 75 train 0.8161 val 0.7365 rel_change 0.01320  0.8s/step
+step 80 train 0.7082 val 0.7276 rel_change 0.01391  0.8s/step
+step 85 train 0.7075 val 0.7194 rel_change 0.01462  0.7s/step
+step 90 train 0.7081 val 0.7129 rel_change 0.01531  0.7s/step
+step 95 train 0.6840 val 0.7054 rel_change 0.01600  0.7s/step
+step 100 train 0.6914 val 0.6987 rel_change 0.01669  0.7s/step
+step 105 train 0.6743 val 0.6908 rel_change 0.01737  0.7s/step
+step 110 train 0.6735 val 0.6841 rel_change 0.01806  0.7s/step
+step 115 train 0.6936 val 0.6790 rel_change 0.01873  0.7s/step
+step 120 train 0.7189 val 0.6729 rel_change 0.01941  0.7s/step
+step 125 train 0.5486 val 0.6677 rel_change 0.02007  0.7s/step
+step 130 train 0.5685 val 0.6611 rel_change 0.02073  0.7s/step
+step 135 train 0.5284 val 0.6559 rel_change 0.02138  0.7s/step
+step 140 train 0.5851 val 0.6510 rel_change 0.02201  0.7s/step
+step 145 train 0.5414 val 0.6459 rel_change 0.02264  0.7s/step
+step 150 train 0.5500 val 0.6409 rel_change 0.02325  0.7s/step
+LT_DONE best val 0.6409 at step 150 (start 1.0129)

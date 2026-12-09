@@ -1,0 +1,10 @@
+sft modules 252 r 16 alpha 32 targets ['v_proj', 'k_proj', 'down_proj', 'q_proj', 'o_proj', 'up_proj', 'gate_proj']
+modules in all adapters 252
+  weight-space 60 / 252 10s
+  weight-space 120 / 252 20s
+  weight-space 180 / 252 30s
+  weight-space 240 / 252 41s
+sft mean relative update (x1000) by type {'down_proj': 2.78, 'gate_proj': 6.21, 'k_proj': 3.83, 'o_proj': 4.21, 'q_proj': 3.88, 'up_proj': 5.19, 'v_proj': 3.73}
+sft mean relative update (x1000) by layer [3.5, 4.3, 4.2, 4.2, 4.0, 4.0, 3.8, 3.6, 3.6, 3.5, 4.0, 4.0, 4.0, 4.0, 4.0, 4.1, 4.2, 4.3, 4.4, 4.5, 4.5, 4.6, 4.6, 4.6, 4.5, 4.6, 4.5, 4.5, 4.6, 4.4, 4.7, 4.6, 4.5, 4.5, 4.8, 4.9]
+sft top [('L21.mlp.gate_proj', 8.7), ('L20.mlp.gate_proj', 8.3), ('L22.mlp.gate_proj', 8.1), ('L25.mlp.gate_proj', 7.6), ('L23.mlp.gate_proj', 7.6)]
+PART1_DONE

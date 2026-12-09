@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights: 100%|██████████| 253/253 [00:00<00:00, 5712.25it/s]
+pipeline weightspacelabs/theta-3B loaded in 56s params 3.27B
+lape store entries 1589944
+store sample ['name: decoder_transformer.layers.0.self_attn.o_proj.weight, shape: (512, 512)', 'name: decoder_transformer.layers.1.self_attn.o_proj.weight, shape: (512, 512)', 'name: decoder_transformer.layers.2.self_attn.o_proj.weight, shape: (512, 512)']
+qwen3-8b style keys in store 904 2317
+config {'window_config': {'window_size': 2048, 'pad_windows': True}, 'signal_dims': {'description': 512, 'lape': 512}, 'use_amp': True}
+model.layers.15.self_attn.o_proj.weight (4096, 4096) lape {'from_store': 1, 'computed': 0, 'keys': 1} 0s
+model.layers.15.self_attn.o_proj.weight tokens (65536, 128) roundtrip 59s rel err 0.398 cos 0.921 latent mean norm 0.395
+model.layers.15.self_attn.o_proj.weight latent shift on touched tokens 2.6415, on untouched 0.619402, typical token latent norm 11.186
+model.layers.22.mlp.down_proj.weight (4096, 12288) lape {'from_store': 1, 'computed': 0, 'keys': 1} 0s
+model.layers.22.mlp.down_proj.weight tokens (196608, 128) roundtrip 146s rel err 0.398 cos 0.927 latent mean norm 0.356
+model.layers.22.mlp.down_proj.weight latent shift on touched tokens 2.6225, on untouched 0.232433, typical token latent norm 11.310
+PROBE_DONE

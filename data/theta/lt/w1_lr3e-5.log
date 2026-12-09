@@ -1,0 +1,37 @@
+examples 27 train 21 val 6 distinct openings 17
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<05:12,  1.27it/s]Loading weights:   1%|          | 2/399 [00:01<04:06,  1.61it/s]Loading weights:   1%|          | 4/399 [00:01<01:49,  3.59it/s]Loading weights:   4%|▍         | 16/399 [00:01<00:20, 19.12it/s]Loading weights:   7%|▋         | 26/399 [00:01<00:12, 30.51it/s]Loading weights:   8%|▊         | 32/399 [00:01<00:10, 35.75it/s]Loading weights:  10%|▉         | 38/399 [00:01<00:09, 37.95it/s]Loading weights:  12%|█▏        | 48/399 [00:02<00:07, 48.43it/s]Loading weights:  14%|█▍        | 55/399 [00:02<00:07, 48.98it/s]Loading weights:  15%|█▌        | 61/399 [00:02<00:07, 47.07it/s]Loading weights:  18%|█▊        | 71/399 [00:02<00:05, 54.87it/s]Loading weights:  20%|██        | 81/399 [00:02<00:05, 59.94it/s]Loading weights:  22%|██▏       | 88/399 [00:02<00:05, 60.05it/s]Loading weights:  24%|██▍       | 95/399 [00:02<00:05, 53.76it/s]Loading weights:  26%|██▌       | 104/399 [00:03<00:05, 57.25it/s]Loading weights:  29%|██▊       | 114/399 [00:03<00:04, 61.70it/s]Loading weights:  30%|███       | 121/399 [00:03<00:04, 61.13it/s]Loading weights:  32%|███▏      | 128/399 [00:03<00:04, 55.96it/s]Loading weights:  34%|███▎      | 134/399 [00:03<00:05, 52.70it/s]Loading weights:  36%|███▌      | 142/399 [00:03<00:04, 56.98it/s]Loading weights:  37%|███▋      | 148/399 [00:03<00:04, 55.18it/s]Loading weights:  40%|███▉      | 158/399 [00:03<00:03, 61.72it/s]Loading weights:  41%|████▏     | 165/399 [00:04<00:03, 60.73it/s]Loading weights:  43%|████▎     | 172/399 [00:04<00:03, 57.13it/s]Loading weights:  45%|████▌     | 181/399 [00:04<00:04, 50.47it/s]Loading weights:  48%|████▊     | 192/399 [00:04<00:03, 61.05it/s]Loading weights:  51%|█████     | 202/399 [00:04<00:03, 65.29it/s]Loading weights:  52%|█████▏    | 209/399 [00:04<00:02, 64.53it/s]Loading weights:  54%|█████▍    | 216/399 [00:04<00:03, 57.38it/s]Loading weights:  56%|█████▋    | 225/399 [00:05<00:02, 60.16it/s]Loading weights:  59%|█████▉    | 235/399 [00:05<00:03, 48.89it/s]Loading weights:  60%|██████    | 241/399 [00:05<00:03, 49.34it/s]Loading weights:  62%|██████▏   | 247/399 [00:05<00:03, 44.97it/s]Loading weights:  64%|██████▍   | 257/399 [00:05<00:02, 52.54it/s]Loading weights:  66%|██████▌   | 264/399 [00:05<00:02, 46.40it/s]Loading weights:  69%|██████▊   | 274/399 [00:06<00:02, 55.84it/s]Loading weights:  70%|███████   | 281/399 [00:06<00:02, 53.45it/s]Loading weights:  73%|███████▎  | 291/399 [00:06<00:01, 61.10it/s]Loading weights:  75%|███████▌  | 301/399 [00:06<00:01, 64.14it/s]Loading weights:  77%|███████▋  | 308/399 [00:06<00:01, 61.33it/s]Loading weights:  79%|███████▉  | 315/399 [00:06<00:01, 53.47it/s]Loading weights:  81%|████████  | 324/399 [00:06<00:01, 60.99it/s]Loading weights:  84%|████████▎ | 334/399 [00:07<00:00, 65.48it/s]Loading weights:  85%|████████▌ | 341/399 [00:07<00:00, 64.21it/s]Loading weights:  87%|████████▋ | 348/399 [00:07<00:00, 60.43it/s]Loading weights:  89%|████████▉ | 357/399 [00:07<00:00, 65.67it/s]Loading weights:  91%|█████████ | 364/399 [00:07<00:00, 56.44it/s]Loading weights:  93%|█████████▎| 373/399 [00:07<00:00, 63.18it/s]Loading weights:  95%|█████████▌| 380/399 [00:07<00:00, 57.63it/s]Loading weights:  98%|█████████▊| 390/399 [00:07<00:00, 64.78it/s]Loading weights: 100%|██████████| 399/399 [00:08<00:00, 49.65it/s]
+step 0 val 1.0129
+/workspace/wsp/theta/latent_train.py:109: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  curve.append((step, v, float(loss), rel)); print('step %d train %.4f val %.4f rel_change %.5f  %.1fs/step' % (step, float(loss), v, rel, (time.time() - t0) / step), flush=True)
+step 5 train 0.8663 val 0.8933 rel_change 0.00397  0.6s/step
+step 10 train 1.0084 val 0.8388 rel_change 0.00673  0.6s/step
+step 15 train 0.7859 val 0.7972 rel_change 0.00925  0.6s/step
+step 20 train 0.7426 val 0.7689 rel_change 0.01164  0.6s/step
+step 25 train 0.7840 val 0.7449 rel_change 0.01387  0.6s/step
+step 30 train 0.7156 val 0.7243 rel_change 0.01598  0.6s/step
+step 35 train 0.6696 val 0.7023 rel_change 0.01798  0.6s/step
+step 40 train 0.6484 val 0.6854 rel_change 0.01988  0.6s/step
+step 45 train 0.6184 val 0.6678 rel_change 0.02174  0.6s/step
+step 50 train 0.5751 val 0.6531 rel_change 0.02356  0.6s/step
+step 55 train 0.5339 val 0.6412 rel_change 0.02534  0.6s/step
+step 60 train 0.5301 val 0.6307 rel_change 0.02705  0.6s/step
+step 65 train 0.5312 val 0.6203 rel_change 0.02872  0.6s/step
+step 70 train 0.4278 val 0.6107 rel_change 0.03036  0.6s/step
+step 75 train 0.4702 val 0.6036 rel_change 0.03195  0.6s/step
+step 80 train 0.3737 val 0.5987 rel_change 0.03354  0.6s/step
+step 85 train 0.3449 val 0.5930 rel_change 0.03508  0.6s/step
+step 90 train 0.3464 val 0.5915 rel_change 0.03657  0.6s/step
+step 95 train 0.2869 val 0.5940 rel_change 0.03801  0.6s/step
+step 100 train 0.3066 val 0.5955 rel_change 0.03942  0.6s/step
+step 105 train 0.3238 val 0.5936 rel_change 0.04076  0.6s/step
+step 110 train 0.2321 val 0.5973 rel_change 0.04208  0.6s/step
+step 115 train 0.2775 val 0.6013 rel_change 0.04335  0.6s/step
+step 120 train 0.2644 val 0.6084 rel_change 0.04457  0.6s/step
+step 125 train 0.1370 val 0.6164 rel_change 0.04575  0.6s/step
+step 130 train 0.1638 val 0.6214 rel_change 0.04685  0.6s/step
+step 135 train 0.1211 val 0.6370 rel_change 0.04791  0.6s/step
+step 140 train 0.1544 val 0.6528 rel_change 0.04891  0.6s/step
+step 145 train 0.1444 val 0.6617 rel_change 0.04982  0.6s/step
+step 150 train 0.1089 val 0.6773 rel_change 0.05069  0.6s/step
+LT_DONE best val 0.5915 at step 90 (start 1.0129)

@@ -1,0 +1,37 @@
+examples 27 train 21 val 6 distinct openings 17
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<01:04,  6.22it/s]Loading weights:   1%|          | 2/399 [00:00<01:14,  5.33it/s]Loading weights:   4%|▍         | 16/399 [00:00<00:08, 45.56it/s]Loading weights:   9%|▉         | 37/399 [00:00<00:03, 90.68it/s]Loading weights:  13%|█▎        | 50/399 [00:00<00:03, 101.19it/s]Loading weights:  18%|█▊        | 71/399 [00:00<00:02, 127.14it/s]Loading weights:  23%|██▎       | 92/399 [00:00<00:02, 137.91it/s]Loading weights:  29%|██▊       | 114/399 [00:01<00:01, 154.20it/s]Loading weights:  33%|███▎      | 131/399 [00:01<00:01, 156.14it/s]Loading weights:  37%|███▋      | 148/399 [00:01<00:01, 157.81it/s]Loading weights:  42%|████▏     | 167/399 [00:01<00:01, 166.77it/s]Loading weights:  46%|████▌     | 184/399 [00:01<00:01, 160.70it/s]Loading weights:  51%|█████     | 203/399 [00:01<00:01, 164.62it/s]Loading weights:  56%|█████▌    | 224/399 [00:01<00:01, 171.56it/s]Loading weights:  61%|██████    | 242/399 [00:01<00:00, 164.07it/s]Loading weights:  65%|██████▍   | 259/399 [00:01<00:00, 156.65it/s]Loading weights:  70%|███████   | 280/399 [00:02<00:00, 163.77it/s]Loading weights:  74%|███████▍  | 297/399 [00:02<00:00, 158.88it/s]Loading weights:  78%|███████▊  | 313/399 [00:02<00:00, 153.31it/s]Loading weights:  83%|████████▎ | 330/399 [00:02<00:00, 157.70it/s]Loading weights:  87%|████████▋ | 346/399 [00:02<00:00, 144.77it/s]Loading weights:  92%|█████████▏| 367/399 [00:02<00:00, 156.72it/s]Loading weights:  96%|█████████▌| 383/399 [00:02<00:00, 147.92it/s]Loading weights: 100%|██████████| 399/399 [00:02<00:00, 139.46it/s]
+step 0 val 1.0129
+/workspace/wsp/theta/latent_train.py:109: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  curve.append((step, v, float(loss), rel)); print('step %d train %.4f val %.4f rel_change %.5f  %.1fs/step' % (step, float(loss), v, rel, (time.time() - t0) / step), flush=True)
+step 5 train 0.6737 val 0.6771 rel_change 0.03058  1.0s/step
+step 10 train 0.5304 val 0.6700 rel_change 0.04431  1.0s/step
+step 15 train 0.1993 val 0.6751 rel_change 0.05392  0.9s/step
+step 20 train 0.1090 val 0.7301 rel_change 0.06111  0.9s/step
+step 25 train 0.0769 val 0.7679 rel_change 0.06651  0.9s/step
+step 30 train 0.0660 val 0.7889 rel_change 0.07064  0.9s/step
+step 35 train 0.0297 val 0.8046 rel_change 0.07388  0.9s/step
+step 40 train 0.0200 val 0.8639 rel_change 0.07637  0.9s/step
+step 45 train 0.0411 val 0.9584 rel_change 0.07823  0.8s/step
+step 50 train 0.0694 val 0.9232 rel_change 0.07970  0.9s/step
+step 55 train 0.0872 val 0.8169 rel_change 0.08121  0.9s/step
+step 60 train 0.0368 val 0.7659 rel_change 0.08262  0.9s/step
+step 65 train 0.0207 val 0.8111 rel_change 0.08381  0.9s/step
+step 70 train 0.0138 val 0.8813 rel_change 0.08475  0.9s/step
+step 75 train 0.0048 val 0.9393 rel_change 0.08545  0.8s/step
+step 80 train 0.0072 val 0.9800 rel_change 0.08596  0.8s/step
+step 85 train 0.0053 val 0.9884 rel_change 0.08631  0.8s/step
+step 90 train 0.0063 val 0.9781 rel_change 0.08657  0.8s/step
+step 95 train 0.0056 val 0.9810 rel_change 0.08677  0.9s/step
+step 100 train 0.0077 val 0.9892 rel_change 0.08691  0.8s/step
+step 105 train 0.0026 val 0.9959 rel_change 0.08702  0.8s/step
+step 110 train 0.0049 val 1.0166 rel_change 0.08710  0.8s/step
+step 115 train 0.0038 val 1.0276 rel_change 0.08717  0.8s/step
+step 120 train 0.0020 val 1.0421 rel_change 0.08722  0.8s/step
+step 125 train 0.0045 val 1.0558 rel_change 0.08726  0.8s/step
+step 130 train 0.0047 val 1.0655 rel_change 0.08729  0.8s/step
+step 135 train 0.0047 val 1.0764 rel_change 0.08733  0.8s/step
+step 140 train 0.0030 val 1.0830 rel_change 0.08736  0.8s/step
+step 145 train 0.0033 val 1.0833 rel_change 0.08739  0.7s/step
+step 150 train 0.0093 val 1.0862 rel_change 0.08742  0.7s/step
+LT_DONE best val 0.6700 at step 10 (start 1.0129)

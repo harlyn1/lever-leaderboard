@@ -1,0 +1,18 @@
+examples 27 train 21 val 6 distinct openings 17
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<01:21,  4.87it/s]Loading weights:   1%|          | 2/399 [00:00<01:28,  4.49it/s]Loading weights:   4%|▍         | 15/399 [00:00<00:09, 38.61it/s]Loading weights:   7%|▋         | 27/399 [00:00<00:06, 60.17it/s]Loading weights:  10%|▉         | 39/399 [00:00<00:04, 75.88it/s]Loading weights:  14%|█▍        | 56/399 [00:00<00:03, 102.02it/s]Loading weights:  18%|█▊        | 70/399 [00:00<00:02, 111.58it/s]Loading weights:  21%|██        | 83/399 [00:01<00:02, 110.70it/s]Loading weights:  25%|██▍       | 99/399 [00:01<00:02, 124.54it/s]Loading weights:  29%|██▉       | 115/399 [00:01<00:02, 129.94it/s]Loading weights:  33%|███▎      | 131/399 [00:01<00:01, 135.72it/s]Loading weights:  37%|███▋      | 148/399 [00:01<00:01, 139.87it/s]Loading weights:  42%|████▏     | 166/399 [00:01<00:01, 148.54it/s]Loading weights:  46%|████▌     | 182/399 [00:01<00:01, 134.46it/s]Loading weights:  51%|█████     | 203/399 [00:01<00:01, 147.81it/s]Loading weights:  55%|█████▍    | 219/399 [00:01<00:01, 147.58it/s]Loading weights:  59%|█████▉    | 236/399 [00:02<00:01, 147.21it/s]Loading weights:  63%|██████▎   | 251/399 [00:02<00:01, 145.71it/s]Loading weights:  67%|██████▋   | 268/399 [00:02<00:00, 145.05it/s]Loading weights:  71%|███████   | 283/399 [00:02<00:00, 137.59it/s]Loading weights:  75%|███████▌  | 301/399 [00:02<00:00, 142.82it/s]Loading weights:  79%|███████▉  | 316/399 [00:02<00:00, 136.20it/s]Loading weights:  84%|████████▎ | 334/399 [00:02<00:00, 141.14it/s]Loading weights:  87%|████████▋ | 349/399 [00:02<00:00, 135.20it/s]Loading weights:  92%|█████████▏| 367/399 [00:03<00:00, 140.87it/s]Loading weights:  96%|█████████▌| 382/399 [00:03<00:00, 135.62it/s]Loading weights: 100%|██████████| 399/399 [00:03<00:00, 122.01it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 41/253 [00:00<00:00, 400.10it/s]Loading weights:  32%|███▏      | 82/253 [00:00<00:00, 316.11it/s]Loading weights:  45%|████▌     | 115/253 [00:00<00:00, 318.64it/s]Loading weights:  62%|██████▏   | 157/253 [00:00<00:00, 353.24it/s]Loading weights: 100%|██████████| 253/253 [00:00<00:00, 524.63it/s]
+latent mode theta-3B windows 32 radius 11.31 decode(z0) rel err 0.414
+step 0 val 1.0129
+/workspace/wsp/theta/latent_train.py:109: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  curve.append((step, v, float(loss), rel)); print('step %d train %.4f val %.4f rel_change %.5f  %.1fs/step' % (step, float(loss), v, rel, (time.time() - t0) / step), flush=True)
+step 5 train 0.6719 val 0.6725 rel_change 0.12732  75.8s/step
+step 10 train 0.5869 val 0.6232 rel_change 0.18497  75.9s/step
+step 15 train 0.2851 val 0.6341 rel_change 0.22397  72.1s/step
+step 20 train 0.1746 val 0.6552 rel_change 0.25271  74.7s/step
+step 25 train 0.0924 val 0.6817 rel_change 0.27496  74.4s/step
+step 30 train 0.0526 val 0.7362 rel_change 0.29269  69.8s/step
+step 35 train 0.0357 val 0.7599 rel_change 0.30570  66.5s/step
+step 40 train 0.0254 val 0.7943 rel_change 0.31544  64.0s/step
+LT_DONE best val 0.6232 at step 10 (start 1.0129)

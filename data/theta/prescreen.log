@@ -1,0 +1,15 @@
+edits {'train:z4_200M': 4, 'train:w4_lr1e-5': 4, 'train:w4_lr3e-5': 4, 'train:w4_lr1e-4': 4, 'train:w4_lr3e-4': 4, 'editor:state1_pass10': 4, 'editor:state2_pass12': 4, 'editor:state3_pass14': 4, 'editor:state4_pass16': 4, 'editor:final': 4}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/253 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 42/253 [00:00<00:00, 403.08it/s]Loading weights:  33%|███▎      | 83/253 [00:00<00:00, 367.27it/s]Loading weights:  47%|████▋     | 120/253 [00:00<00:00, 365.03it/s]Loading weights:  63%|██████▎   | 159/253 [00:00<00:00, 370.03it/s]Loading weights: 100%|██████████| 253/253 [00:00<00:00, 523.70it/s]
+pipeline weightspacelabs/theta-3B loaded in 28s params 3.27B
+train:z4_200M {'rel_change': 0.22171, 'pooled_l2': 0.06066, 'pooled_cos_dist': 0.01, 'tok_shift_mean': 5.44564, 'tok_shift_p99': 10.4823, 'tok_moved_share': 0.99863, 'tok_norm': 11.17433, 'sec': 58.371}
+train:w4_lr1e-5 {'rel_change': 0.00998, 'pooled_l2': 0.00602, 'pooled_cos_dist': 0.00013, 'tok_shift_mean': 1.22827, 'tok_shift_p99': 4.38117, 'tok_moved_share': 0.63764, 'tok_norm': 11.17433, 'sec': 30.84769}
+train:w4_lr3e-5 {'rel_change': 0.01332, 'pooled_l2': 0.00692, 'pooled_cos_dist': 0.00018, 'tok_shift_mean': 1.36235, 'tok_shift_p99': 4.56395, 'tok_moved_share': 0.68534, 'tok_norm': 11.17433, 'sec': 29.79648}
+train:w4_lr1e-4 {'rel_change': 0.0205, 'pooled_l2': 0.00799, 'pooled_cos_dist': 0.00024, 'tok_shift_mean': 1.6432, 'tok_shift_p99': 4.88751, 'tok_moved_share': 0.77356, 'tok_norm': 11.17433, 'sec': 30.67049}
+train:w4_lr3e-4 {'rel_change': 0.04431, 'pooled_l2': 0.0105, 'pooled_cos_dist': 0.0004, 'tok_shift_mean': 2.46767, 'tok_shift_p99': 5.77777, 'tok_moved_share': 0.93135, 'tok_norm': 11.17433, 'sec': 32.19678}
+editor:state1_pass10 {'rel_change': 0.01546, 'pooled_l2': 0.00431, 'pooled_cos_dist': 9e-05, 'tok_shift_mean': 1.43295, 'tok_shift_p99': 4.62574, 'tok_moved_share': 0.7103, 'tok_norm': 11.28539, 'sec': 168.54571}
+editor:state2_pass12 {'rel_change': 0.01907, 'pooled_l2': 0.00463, 'pooled_cos_dist': 0.0001, 'tok_shift_mean': 1.58077, 'tok_shift_p99': 4.80565, 'tok_moved_share': 0.75445, 'tok_norm': 11.28539, 'sec': 86.02544}
+editor:state3_pass14 {'rel_change': 0.02211, 'pooled_l2': 0.00497, 'pooled_cos_dist': 0.00012, 'tok_shift_mean': 1.69987, 'tok_shift_p99': 4.92842, 'tok_moved_share': 0.78718, 'tok_norm': 11.28539, 'sec': 86.92245}
+editor:state4_pass16 {'rel_change': 0.02271, 'pooled_l2': 0.00524, 'pooled_cos_dist': 0.00013, 'tok_shift_mean': 1.72475, 'tok_shift_p99': 4.96142, 'tok_moved_share': 0.7932, 'tok_norm': 11.28539, 'sec': 84.22048}
+editor:final {'rel_change': 0.02271, 'pooled_l2': 0.00524, 'pooled_cos_dist': 0.00013, 'tok_shift_mean': 1.72475, 'tok_shift_p99': 4.96142, 'tok_moved_share': 0.7932, 'tok_norm': 11.28539, 'sec': 79.54643}
+PRESCREEN_DONE

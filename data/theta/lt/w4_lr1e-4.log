@@ -1,0 +1,37 @@
+examples 27 train 21 val 6 distinct openings 17
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<01:12,  5.48it/s]Loading weights:   1%|          | 2/399 [00:00<01:13,  5.38it/s]Loading weights:   4%|▍         | 17/399 [00:00<00:07, 49.28it/s]Loading weights:  10%|▉         | 38/399 [00:00<00:03, 97.45it/s]Loading weights:  15%|█▍        | 59/399 [00:00<00:02, 130.12it/s]Loading weights:  20%|██        | 81/399 [00:00<00:02, 150.40it/s]Loading weights:  25%|██▌       | 100/399 [00:00<00:01, 159.91it/s]Loading weights:  30%|██▉       | 118/399 [00:01<00:01, 162.42it/s]Loading weights:  34%|███▍      | 137/399 [00:01<00:01, 167.87it/s]Loading weights:  40%|███▉      | 158/399 [00:01<00:01, 175.41it/s]Loading weights:  44%|████▍     | 177/399 [00:01<00:01, 177.51it/s]Loading weights:  49%|████▉     | 196/399 [00:01<00:01, 177.01it/s]Loading weights:  54%|█████▎    | 214/399 [00:01<00:01, 176.21it/s]Loading weights:  59%|█████▉    | 235/399 [00:01<00:00, 184.50it/s]Loading weights:  64%|██████▎   | 254/399 [00:01<00:00, 184.88it/s]Loading weights:  68%|██████▊   | 273/399 [00:01<00:00, 180.75it/s]Loading weights:  73%|███████▎  | 292/399 [00:01<00:00, 173.38it/s]Loading weights:  78%|███████▊  | 313/399 [00:02<00:00, 177.43it/s]Loading weights:  84%|████████▎ | 334/399 [00:02<00:00, 183.99it/s]Loading weights:  88%|████████▊ | 353/399 [00:02<00:00, 184.30it/s]Loading weights:  93%|█████████▎| 372/399 [00:02<00:00, 181.95it/s]Loading weights:  98%|█████████▊| 391/399 [00:02<00:00, 174.70it/s]Loading weights: 100%|██████████| 399/399 [00:02<00:00, 157.47it/s]
+step 0 val 1.0129
+/workspace/wsp/theta/latent_train.py:109: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  curve.append((step, v, float(loss), rel)); print('step %d train %.4f val %.4f rel_change %.5f  %.1fs/step' % (step, float(loss), v, rel, (time.time() - t0) / step), flush=True)
+step 5 train 0.6662 val 0.6782 rel_change 0.01082  0.6s/step
+step 10 train 0.5735 val 0.6312 rel_change 0.01634  0.6s/step
+step 15 train 0.2980 val 0.6050 rel_change 0.02050  0.6s/step
+step 20 train 0.2010 val 0.6107 rel_change 0.02378  0.7s/step
+step 25 train 0.1106 val 0.6362 rel_change 0.02640  0.6s/step
+step 30 train 0.0657 val 0.6570 rel_change 0.02852  0.6s/step
+step 35 train 0.0438 val 0.7086 rel_change 0.03020  0.6s/step
+step 40 train 0.0337 val 0.7411 rel_change 0.03149  0.6s/step
+step 45 train 0.0407 val 0.7635 rel_change 0.03248  0.6s/step
+step 50 train 0.0505 val 0.7003 rel_change 0.03328  0.6s/step
+step 55 train 0.0417 val 0.6994 rel_change 0.03399  0.6s/step
+step 60 train 0.0285 val 0.6974 rel_change 0.03459  0.6s/step
+step 65 train 0.0121 val 0.7117 rel_change 0.03511  0.6s/step
+step 70 train 0.0159 val 0.7783 rel_change 0.03556  0.6s/step
+step 75 train 0.0055 val 0.8310 rel_change 0.03592  0.6s/step
+step 80 train 0.0097 val 0.8542 rel_change 0.03621  0.6s/step
+step 85 train 0.0074 val 0.8660 rel_change 0.03645  0.6s/step
+step 90 train 0.0154 val 0.8735 rel_change 0.03663  0.6s/step
+step 95 train 0.0144 val 0.8638 rel_change 0.03680  0.5s/step
+step 100 train 0.0124 val 0.8171 rel_change 0.03701  0.5s/step
+step 105 train 0.0138 val 0.7963 rel_change 0.03725  0.5s/step
+step 110 train 0.0084 val 0.7982 rel_change 0.03748  0.5s/step
+step 115 train 0.0041 val 0.8104 rel_change 0.03769  0.6s/step
+step 120 train 0.0027 val 0.8299 rel_change 0.03788  0.6s/step
+step 125 train 0.0065 val 0.8445 rel_change 0.03808  0.6s/step
+step 130 train 0.0534 val 0.8489 rel_change 0.03827  0.6s/step
+step 135 train 0.0063 val 0.8423 rel_change 0.03845  0.6s/step
+step 140 train 0.0044 val 0.8356 rel_change 0.03864  0.6s/step
+step 145 train 0.0046 val 0.8375 rel_change 0.03887  0.6s/step
+step 150 train 0.0331 val 0.8416 rel_change 0.03907  0.5s/step
+LT_DONE best val 0.6050 at step 15 (start 1.0129)
